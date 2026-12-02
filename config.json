@@ -1,0 +1,11 @@
+{
+  "poll_seconds": 3,
+  "dry_run_default": true,
+  "room_name_ranges": {
+    "H8/1": "'house booking'!P20:S20",
+    "H8/2": "'house booking'!P21:S21",
+    "H8/3": "'house booking'!P22:S22",
+    "H8/4": "'house booking'!P23:S23"
+  },
+  "note": "Each range is a 4-cell horizontal Name row (columns P to S) on the 'house booking' tab."
+}
