@@ -1,5 +1,5 @@
 {
-  "poll_seconds": 3,
+  "poll_seconds": 1,
   "dry_run_default": true,
   "room_name_ranges": {
     "H8/1": "'house booking'!P20:S20",

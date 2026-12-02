@@ -85,7 +85,7 @@ def main():
             print("Still read-only; checking again...")
         except Exception as exc:
             print(f"Permission check failed (will retry): {exc}")
-        time.sleep(max(2, int(config.get("poll_seconds", 3))))
+        time.sleep(max(1, int(config.get("poll_seconds", 1))))
 
     gc = gspread.authorize(creds)
     sh = gc.open_by_key(spreadsheet_id)
