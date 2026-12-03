@@ -1,7 +1,7 @@
 {
   "spreadsheet_id": "1wnESmxolV85rIVIWfGoN2NdhzRlRzq5HCCJ03Ov7aMY",
-  "target_house": "H8",
-  "total_people": 16,
+  "target_house": "H8 + H23",
+  "total_people": 18,
   "rooms": {
     "H8/1": [
       "Website",
@@ -26,6 +26,10 @@
       "Peach",
       "Konprod",
       "Pleume"
+    ],
+    "H23/1": [
+      "San",
+      "Win"
     ]
   }
 }
